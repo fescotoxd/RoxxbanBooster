@@ -14,7 +14,7 @@ local playerGui      = player:WaitForChild("PlayerGui")
 --  Constants & Settings
 -- ──────────────────────────────────────────────────────────────────────────────
 
-local DEFAULT_SPEED     = 25
+local DEFAULT_SPEED     = 29
 local DEFAULT_JUMP      = 40
 local DEFAULT_KEYBIND   = Enum.KeyCode.T
 
